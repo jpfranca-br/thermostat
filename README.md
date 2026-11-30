@@ -7,6 +7,13 @@ A DIY smart thermostat built with a Wemos D1 Mini (ESP8266). It is controllable 
 <img height="490" alt="dashboard" src="https://github.com/user-attachments/assets/7195a3ef-7a81-4d89-805a-de35f40fc54b" />
 
 
+## TL;DR
+
+- **What it is:** a Wi-Fi thermostat on a Wemos D1 Mini (ESP8266), controlled from an Arduino Cloud dashboard, with an 8-digit LED display. It has heating and cooling modes and compressor protection, and it keeps working with its last settings when offline.
+- **Parts:** Wemos D1 Mini, DS18B20 sensor + 4.7 kΩ resistor, MAX7219 8-digit display, and a 5 V relay (normally closed) on its own 5 V supply. See [Wiring](#wiring).
+- **Cloud:** in [Arduino Cloud](https://cloud.arduino.com), create a Thing with the 5 variables (`currentTemp`, `hysteresis`, `mode`, `protectionTime`, `setpoint`) and a dashboard.
+- **Flash:** in the Arduino IDE, install the `esp8266` boards and the libraries `ArduinoIoTCloud`, `OneWireNg`, `DallasTemperature` and `LedControl`. Open `thermostat.ino`, add `thingProperties.h` and your Wi-Fi and device secrets, then upload.
+
 ## Features
 
 * **Remote Control:** Monitor and control all settings from anywhere using the Arduino IoT Cloud dashboard.
